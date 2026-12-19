@@ -11,7 +11,9 @@
   <meta property="og:title" content="Kara Hannibal, PT, DPT">
   <meta property="og:description" content="Doctor of Physical Therapy and coauthor of research on chronic stress, cortisol dysfunction, and pain rehabilitation.">
   <meta property="og:url" content="https://karahannibal.github.io/">
+  <meta property="og:image" content="https://karahannibal.github.io/kara-hannibal.jpg">
   <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://karahannibal.github.io/kara-hannibal.jpg">
   <meta name="twitter:title" content="Kara Hannibal, PT, DPT">
   <meta name="twitter:description" content="Doctor of Physical Therapy and coauthor of research on chronic stress, cortisol dysfunction, and pain rehabilitation.">
   <script type="application/ld+json">
@@ -24,6 +26,7 @@
       "jobTitle": "Doctor of Physical Therapy",
       "honorificSuffix": "PT, DPT",
       "url": "https://karahannibal.github.io/",
+      "image": "https://karahannibal.github.io/kara-hannibal.jpg",
       "sameAs": [
         "https://pubmed.ncbi.nlm.nih.gov/25035267/",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263906/"
@@ -75,18 +78,15 @@
       border-radius: 28px;
       box-shadow: 0 24px 70px rgba(0,0,0,.10);
     }
-    .monogram {
-      width: 76px;
-      height: 76px;
-      margin: 0 auto 28px;
-      display: grid;
-      place-items: center;
+    .headshot {
+      width: 168px;
+      height: 168px;
+      margin: 0 auto 30px;
+      display: block;
       border-radius: 50%;
-      background: #111;
-      color: #fff;
-      font-size: 25px;
-      font-weight: 700;
-      letter-spacing: .08em;
+      object-fit: cover;
+      object-position: center;
+      border: 1px solid #ddd;
     }
     h1 {
       margin: 0;
@@ -157,7 +157,7 @@
     @media (prefers-color-scheme: dark) {
       body { background: #0d0d0d; color: #f5f5f5; }
       main { background: #171717; border-color: #333; box-shadow: none; }
-      .monogram { background: #f5f5f5; color: #111; }
+      .headshot { border-color: #333; }
       .degree { color: #aaa; }
       .rule { background: #f5f5f5; }
       .publication { border-top-color: #333; }
@@ -167,7 +167,7 @@
 </head>
 <body>
   <main>
-    <div class="monogram" aria-hidden="true">KH</div>
+    <img class="headshot" src="kara-hannibal.jpg" alt="Kara Hannibal, PT, DPT" width="800" height="800">
     <h1>Kara Hannibal</h1>
     <p class="credentials">PT, DPT</p>
     <p class="degree">Doctor of Physical Therapy</p>
