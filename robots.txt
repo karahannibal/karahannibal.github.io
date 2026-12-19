@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karahannibal.github.io/kara-hannibal.github.io/sitemap.xml
